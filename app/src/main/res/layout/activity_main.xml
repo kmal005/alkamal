@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textViewAppTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:text="الكمال للمهام المجدولة"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:id="@+id/imageViewCompanyLogo"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_below="@id/textViewAppTitle"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"
+        android:visibility="gone"
+        tools:src="@android:drawable/sym_def_app_icon" />
+
+    <Button
+        android:id="@+id/buttonCreateTask"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/imageViewCompanyLogo"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/custom_button_bg"
+        android:text="إنشاء مهمة جديدة"
+        android:textColor="@android:color/white" />
+
+    <TextView
+        android:id="@+id/textViewPendingTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/buttonCreateTask"
+        android:layout_marginTop="24dp"
+        android:text="قائمة انتظار المهام" />
+
+    <FrameLayout
+        android:id="@+id/frameLayoutPendingTasks"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_above="@id/buttonAdminPanel"
+        android:layout_below="@id/textViewPendingTitle"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/rounded_corner_bg"
+        android:padding="8dp">
+
+        <ListView
+            android:id="@+id/listViewPendingTasks"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </FrameLayout>
+
+    <Button
+        android:id="@+id/buttonAdminPanel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/buttonsLayout"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/custom_button_bg"
+        android:text="لوحة تحكم المدير"
+        android:visibility="gone"
+        android:textColor="@android:color/white" />
+
+    <LinearLayout
+        android:id="@+id/buttonsLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/textViewFooter"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp">
+
+        <Button
+            android:id="@+id/buttonCompletedTasks"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/custom_button_bg"
+            android:text="المهام المكتملة"
+            android:textColor="@android:color/white" />
+
+        <Button
+            android:id="@+id/buttonIncompleteTasks"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="16dp"
+            android:background="@drawable/custom_button_bg"
+            android:text="غير مكتملة"
+            android:textColor="@android:color/white" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/textViewFooter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:text="برمجة وتطوير: كمال محمد الحميدي" />
+
+</RelativeLayout>
